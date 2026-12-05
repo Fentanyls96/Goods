@@ -1,0 +1,11 @@
+# 模拟账户的设置，quant signal 用。这是模拟，不接券商，不存任何账户信息。
+# 前四项在第一次运行建账户时记进 paper/state.json，之后不能改；
+# 要换就把 paper/ 目录挪走，重新开始。
+
+universe = "with_crypto"   # config/universe.toml 里的标的池
+initial_cash = 100000    # 起始金额，美元
+cost_bps = 5             # 单边成本，基点。和回测基线一致
+min_trade = 1000         # 要调的金额不到这么多美元就不下单。佣金有每笔最低收费，单子太小不划算，见 reports/碎单结论.md
+
+# 临时休市日（规则算不出来的，比如国葬日）。写成 2025-01-09 这样的日期，不加引号。
+closed_days = []

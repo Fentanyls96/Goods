@@ -1,0 +1,556 @@
+{
+ "capital": 100000.0,
+ "start": "2007-05-07",
+ "rows": [
+  {
+   "rule": {
+    "key": "base",
+    "name": "基线：调到边上，带宽 10%",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.0336418954523654,
+     "vol": 0.05621391662013269,
+     "sharpe": 0.34928208892834206,
+     "max_drawdown": -0.09109979391941347,
+     "calmar": 0.36928618611502995,
+     "longest_underwater_days": 730,
+     "worst_year": -0.05042387940802484,
+     "best_year": 0.13304180254282616,
+     "positive_years": 0.75,
+     "gross_cagr": 0.0434583268739519,
+     "trades_per_year": 987.3115220483642,
+     "median_trade": 298.85499382019043,
+     "annual_turnover": 5.126669897011032,
+     "cost_drag": 0.009451877958370276,
+     "cost_bps": 18.436681409663105,
+     "mean_gross": 0.6861866833248317,
+     "drift": 0.0037582621424047916
+    },
+    "tiered": {
+     "cagr": 0.03981668153292062,
+     "vol": 0.056212489697782225,
+     "sharpe": 0.4552093485864783,
+     "max_drawdown": -0.08692838857413099,
+     "calmar": 0.45804002795894067,
+     "longest_underwater_days": 709,
+     "worst_year": -0.045492648995731244,
+     "best_year": 0.14235242381218915,
+     "positive_years": 0.75,
+     "gross_cagr": 0.0434583268739519,
+     "trades_per_year": 987.3115220483642,
+     "median_trade": 298.85499382019043,
+     "annual_turnover": 5.126669897011032,
+     "cost_drag": 0.0034960474728508027,
+     "cost_bps": 6.8193340766665695,
+     "mean_gross": 0.6861866833248317,
+     "drift": 0.0037582621424047916
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "min300",
+    "name": "最小成交 300 美元",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 300,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.03747287890018858,
+     "vol": 0.0563270786383101,
+     "sharpe": 0.4143484934031197,
+     "max_drawdown": -0.0905810583807698,
+     "calmar": 0.41369442541360285,
+     "longest_underwater_days": 710,
+     "worst_year": -0.049585689547653966,
+     "best_year": 0.139336164720109,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04383339064649494,
+     "trades_per_year": 605.9061166429588,
+     "median_trade": 551.7400054931641,
+     "annual_turnover": 4.975800472747739,
+     "cost_drag": 0.006111935887046227,
+     "cost_bps": 12.28332189066072,
+     "mean_gross": 0.6907694199481179,
+     "drift": 0.01276867528449163
+    },
+    "tiered": {
+     "cagr": 0.041563587412756675,
+     "vol": 0.05632417349948445,
+     "sharpe": 0.4842114162134957,
+     "max_drawdown": -0.08763401873077803,
+     "calmar": 0.4742859909283047,
+     "longest_underwater_days": 699,
+     "worst_year": -0.04605324834749902,
+     "best_year": 0.14521958103065113,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04383339064649494,
+     "trades_per_year": 605.9061166429588,
+     "median_trade": 551.7400054931641,
+     "annual_turnover": 4.975800472747739,
+     "cost_drag": 0.002176840154471547,
+     "cost_bps": 4.3748541895801765,
+     "mean_gross": 0.6907694199481179,
+     "drift": 0.01276867528449163
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "min500",
+    "name": "最小成交 500 美元",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 500,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.03977132183397192,
+     "vol": 0.056500010291250936,
+     "sharpe": 0.45240785249577825,
+     "max_drawdown": -0.08854016279452948,
+     "calmar": 0.44918961721662004,
+     "longest_underwater_days": 709,
+     "worst_year": -0.04745208755350039,
+     "best_year": 0.1432905006867755,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04451985867666686,
+     "trades_per_year": 450.53769559032713,
+     "median_trade": 764.5899963378905,
+     "annual_turnover": 4.799500867593089,
+     "cost_drag": 0.004556432262843058,
+     "cost_bps": 9.493554410227812,
+     "mean_gross": 0.6945974929706261,
+     "drift": 0.02270970607990284
+    },
+    "tiered": {
+     "cagr": 0.042817345417753616,
+     "vol": 0.05649880777424691,
+     "sharpe": 0.5041747840443614,
+     "max_drawdown": -0.08612785033982429,
+     "calmar": 0.49713704973262857,
+     "longest_underwater_days": 671,
+     "worst_year": -0.04458952306502151,
+     "best_year": 0.1477013202952051,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04451985867666686,
+     "trades_per_year": 450.53769559032713,
+     "median_trade": 764.5899963378905,
+     "annual_turnover": 4.799500867593089,
+     "cost_drag": 0.0016312681376652494,
+     "cost_bps": 3.3988287171272398,
+     "mean_gross": 0.6945974929706261,
+     "drift": 0.02270970607990284
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "min1000",
+    "name": "最小成交 1000 美元",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 1000,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.04211254963750877,
+     "vol": 0.056897770795173504,
+     "sharpe": 0.48916834174712226,
+     "max_drawdown": -0.09182504611782416,
+     "calmar": 0.45861724461834275,
+     "longest_underwater_days": 671,
+     "worst_year": -0.05010542557525555,
+     "best_year": 0.14829240156505374,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04492664767550658,
+     "trades_per_year": 265.00711237553344,
+     "median_trade": 1319.3599700927734,
+     "annual_turnover": 4.398708749849616,
+     "cost_drag": 0.002696704361888328,
+     "cost_bps": 6.13067269339104,
+     "mean_gross": 0.7038127859972594,
+     "drift": 0.04987048795396165
+    },
+    "tiered": {
+     "cagr": 0.04390514338418572,
+     "vol": 0.05689817304550548,
+     "sharpe": 0.5193620659226693,
+     "max_drawdown": -0.0903310151717982,
+     "calmar": 0.4860472707041283,
+     "longest_underwater_days": 671,
+     "worst_year": -0.048321023988721956,
+     "best_year": 0.15093232171766058,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04492664767550658,
+     "trades_per_year": 265.00711237553344,
+     "median_trade": 1319.3599700927734,
+     "annual_turnover": 4.398708749849616,
+     "cost_drag": 0.0009780582167958672,
+     "cost_bps": 2.223512108705322,
+     "mean_gross": 0.7038127859972594,
+     "drift": 0.04987048795396165
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "min2000",
+    "name": "最小成交 2000 美元",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 2000,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.04529676000755978,
+     "vol": 0.058740974540079115,
+     "sharpe": 0.5275837925796253,
+     "max_drawdown": -0.10034682008687612,
+     "calmar": 0.4514020471036722,
+     "longest_underwater_days": 664,
+     "worst_year": -0.051130017211586276,
+     "best_year": 0.15297204367574269,
+     "positive_years": 0.75,
+     "gross_cagr": 0.046753045224045886,
+     "trades_per_year": 135.14082503556187,
+     "median_trade": 2352.0,
+     "annual_turnover": 3.754038654564251,
+     "cost_drag": 0.0013921955463565973,
+     "cost_bps": 3.708527467248991,
+     "mean_gross": 0.7235481566449199,
+     "drift": 0.10303669284881134
+    },
+    "tiered": {
+     "cagr": 0.04620621272193004,
+     "vol": 0.0587397131393537,
+     "sharpe": 0.5423951186248778,
+     "max_drawdown": -0.0999660159751471,
+     "calmar": 0.4622192079097914,
+     "longest_underwater_days": 664,
+     "worst_year": -0.05021844226656691,
+     "best_year": 0.15431144780142114,
+     "positive_years": 0.75,
+     "gross_cagr": 0.046753045224045886,
+     "trades_per_year": 135.14082503556187,
+     "median_trade": 2352.0,
+     "annual_turnover": 3.754038654564251,
+     "cost_drag": 0.0005225428294291436,
+     "cost_bps": 1.3919484520859244,
+     "mean_gross": 0.7235481566449199,
+     "drift": 0.10303669284881134
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "half",
+    "name": "调到边和目标的中间",
+    "to": 0.5,
+    "band": 1.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.034835214443313056,
+     "vol": 0.05611845712680261,
+     "sharpe": 0.3703283769074372,
+     "max_drawdown": -0.08968883177758413,
+     "calmar": 0.38840080479250255,
+     "longest_underwater_days": 727,
+     "worst_year": -0.04785606194529257,
+     "best_year": 0.13758440769409597,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04236974053479381,
+     "trades_per_year": 719.9487908961593,
+     "median_trade": 542.2999954223633,
+     "annual_turnover": 6.041411311934531,
+     "cost_drag": 0.0072543521482013535,
+     "cost_bps": 12.00771106888669,
+     "mean_gross": 0.6811101915640055,
+     "drift": 0.03470307689763198
+    },
+    "tiered": {
+     "cagr": 0.03967547844910402,
+     "vol": 0.05611469199305304,
+     "sharpe": 0.45347996894002496,
+     "max_drawdown": -0.08660139147336232,
+     "calmar": 0.4581390411181531,
+     "longest_underwater_days": 709,
+     "worst_year": -0.0441857214141107,
+     "best_year": 0.14464798960050995,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04236974053479381,
+     "trades_per_year": 719.9487908961593,
+     "median_trade": 542.2999954223633,
+     "annual_turnover": 6.041411311934531,
+     "cost_drag": 0.0025880721425145777,
+     "cost_bps": 4.283886676283669,
+     "mean_gross": 0.6811101915640055,
+     "drift": 0.03470307689763198
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "target",
+    "name": "调到目标仓位",
+    "to": 1.0,
+    "band": 1.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.036374814711798154,
+     "vol": 0.05587874943905627,
+     "sharpe": 0.3982676671639344,
+     "max_drawdown": -0.08902122321338612,
+     "calmar": 0.40860834527747164,
+     "longest_underwater_days": 727,
+     "worst_year": -0.04213717096409286,
+     "best_year": 0.14114980527837528,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04223861197715029,
+     "trades_per_year": 556.796586059744,
+     "median_trade": 843.5500335693359,
+     "annual_turnover": 7.115972955156999,
+     "cost_drag": 0.005641930570055042,
+     "cost_bps": 7.928544143729907,
+     "mean_gross": 0.6723107925748233,
+     "drift": 0.06102627351944133
+    },
+    "tiered": {
+     "cagr": 0.040124416760662696,
+     "vol": 0.05587564495968411,
+     "sharpe": 0.4628984886671385,
+     "max_drawdown": -0.08718627123553513,
+     "calmar": 0.46021485025166325,
+     "longest_underwater_days": 710,
+     "worst_year": -0.0394133868868044,
+     "best_year": 0.14662477121590078,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04223861197715029,
+     "trades_per_year": 556.796586059744,
+     "median_trade": 843.5500335693359,
+     "annual_turnover": 7.115972955156999,
+     "cost_drag": 0.002030559127652782,
+     "cost_bps": 2.8535228287808776,
+     "mean_gross": 0.6723107925748233,
+     "drift": 0.06102627351944133
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "band20",
+    "name": "带宽 20%",
+    "to": 0.0,
+    "band": 2.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.0387751066607076,
+     "vol": 0.056656536423459095,
+     "sharpe": 0.43441756014228244,
+     "max_drawdown": -0.09025620582251404,
+     "calmar": 0.42961152983715734,
+     "longest_underwater_days": 710,
+     "worst_year": -0.05050130461643498,
+     "best_year": 0.13344989455615086,
+     "positive_years": 0.75,
+     "gross_cagr": 0.045772354211632615,
+     "trades_per_year": 703.1522048364153,
+     "median_trade": 299.50000762939453,
+     "annual_turnover": 3.6350715353404945,
+     "cost_drag": 0.006713328620074232,
+     "cost_bps": 18.46821597541243,
+     "mean_gross": 0.7028551298661447,
+     "drift": 0.08463158680326932
+    },
+    "tiered": {
+     "cagr": 0.04317112414698432,
+     "vol": 0.05665681480236416,
+     "sharpe": 0.5089297652592581,
+     "max_drawdown": -0.08729187524145066,
+     "calmar": 0.494560622366885,
+     "longest_underwater_days": 671,
+     "worst_year": -0.046905522143796285,
+     "best_year": 0.1403629420053698,
+     "positive_years": 0.75,
+     "gross_cagr": 0.045772354211632615,
+     "trades_per_year": 703.1522048364153,
+     "median_trade": 299.50000762939453,
+     "annual_turnover": 3.6350715353404945,
+     "cost_drag": 0.0024904562138377538,
+     "cost_bps": 6.851189005842973,
+     "mean_gross": 0.7028551298661447,
+     "drift": 0.08463158680326932
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "band30",
+    "name": "带宽 30%",
+    "to": 0.0,
+    "band": 3.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.04188575056550792,
+     "vol": 0.05700532520131927,
+     "sharpe": 0.4845621020757819,
+     "max_drawdown": -0.09274568971678931,
+     "calmar": 0.45161937652748446,
+     "longest_underwater_days": 669,
+     "worst_year": -0.05360694685834122,
+     "best_year": 0.1319762344388311,
+     "positive_years": 0.8,
+     "gross_cagr": 0.047208705201763346,
+     "trades_per_year": 532.728307254623,
+     "median_trade": 298.76000213623047,
+     "annual_turnover": 2.7427690181207454,
+     "cost_drag": 0.0050958620480885735,
+     "cost_bps": 18.579260646527537,
+     "mean_gross": 0.7168050866216973,
+     "drift": 0.15259085864960656
+    },
+    "tiered": {
+     "cagr": 0.04523297336388454,
+     "vol": 0.057003061796506674,
+     "sharpe": 0.5408336186761972,
+     "max_drawdown": -0.09050222179187561,
+     "calmar": 0.49979959020127734,
+     "longest_underwater_days": 667,
+     "worst_year": -0.05085121991153385,
+     "best_year": 0.13740260320956654,
+     "positive_years": 0.8,
+     "gross_cagr": 0.047208705201763346,
+     "trades_per_year": 532.728307254623,
+     "median_trade": 298.76000213623047,
+     "annual_turnover": 2.7427690181207454,
+     "cost_drag": 0.0018884340266674246,
+     "cost_bps": 6.885136933482344,
+     "mean_gross": 0.7168050866216973,
+     "drift": 0.15259085864960656
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "weekly",
+    "name": "一周调一次",
+    "to": 0.0,
+    "band": 1.0,
+    "min_value": 0.0,
+    "weekly": true
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.0390701670952498,
+     "vol": 0.057777184399350874,
+     "sharpe": 0.4320244855840926,
+     "max_drawdown": -0.09373679239640231,
+     "calmar": 0.4168071692705941,
+     "longest_underwater_days": 699,
+     "worst_year": -0.05433808647213212,
+     "best_year": 0.12711237753922355,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04238134328673948,
+     "trades_per_year": 320.927453769559,
+     "median_trade": 753.3500289916992,
+     "annual_turnover": 4.270555751849916,
+     "cost_drag": 0.003181488333290538,
+     "cost_bps": 7.449822735395464,
+     "mean_gross": 0.6835439143794774,
+     "drift": 0.050927614153907085
+    },
+    "tiered": {
+     "cagr": 0.041154423675057394,
+     "vol": 0.05778287255584343,
+     "sharpe": 0.46665768297062554,
+     "max_drawdown": -0.09242541426654316,
+     "calmar": 0.44527172533274517,
+     "longest_underwater_days": 671,
+     "worst_year": -0.05275311360106372,
+     "best_year": 0.12949121364706118,
+     "positive_years": 0.75,
+     "gross_cagr": 0.04238134328673948,
+     "trades_per_year": 320.927453769559,
+     "median_trade": 753.3500289916992,
+     "annual_turnover": 4.270555751849916,
+     "cost_drag": 0.001177712339162958,
+     "cost_bps": 2.7577495941899297,
+     "mean_gross": 0.6835439143794774,
+     "drift": 0.050927614153907085
+    }
+   }
+  },
+  {
+   "rule": {
+    "key": "target_band20",
+    "name": "调到目标仓位，带宽 20%",
+    "to": 1.0,
+    "band": 2.0,
+    "min_value": 0.0,
+    "weekly": false
+   },
+   "plans": {
+    "fixed": {
+     "cagr": 0.0404294302236099,
+     "vol": 0.05573857938371623,
+     "sharpe": 0.4691561103656172,
+     "max_drawdown": -0.07811175180523022,
+     "calmar": 0.5175844772297479,
+     "longest_underwater_days": 699,
+     "worst_year": -0.03936173892512895,
+     "best_year": 0.1465770046126489,
+     "positive_years": 0.75,
+     "gross_cagr": 0.043270874917909596,
+     "trades_per_year": 266.7482219061166,
+     "median_trade": 1447.0400390625,
+     "annual_turnover": 5.583084366742332,
+     "cost_drag": 0.0027272704283649034,
+     "cost_bps": 4.884881275681376,
+     "mean_gross": 0.6756416147263844,
+     "drift": 0.06125881624674093
+    },
+    "tiered": {
+     "cagr": 0.042224649502298206,
+     "vol": 0.055738209525110015,
+     "sharpe": 0.5000780998738774,
+     "max_drawdown": -0.07702176299778474,
+     "calmar": 0.5482171253793898,
+     "longest_underwater_days": 699,
+     "worst_year": -0.03885925048089112,
+     "best_year": 0.14927869429812546,
+     "positive_years": 0.75,
+     "gross_cagr": 0.043270874917909596,
+     "trades_per_year": 266.7482219061166,
+     "median_trade": 1447.0400390625,
+     "annual_turnover": 5.583084366742332,
+     "cost_drag": 0.0010033299276708562,
+     "cost_bps": 1.7970889597290614,
+     "mean_gross": 0.6756416147263844,
+     "drift": 0.06125881624674093
+    }
+   }
+  }
+ ]
+}

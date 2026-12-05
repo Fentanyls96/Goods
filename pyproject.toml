@@ -1,0 +1,26 @@
+[project]
+name = "quant"
+version = "0.1.0"
+description = "个人量化研究：ETF 趋势跟踪回测、每日信号和模拟账户，不接券商"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "websockets>=17",
+    "yfinance>=1.8.0",
+]
+
+[project.scripts]
+quant = "quant:main"
+
+[build-system]
+requires = ["uv_build>=0.11.13,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

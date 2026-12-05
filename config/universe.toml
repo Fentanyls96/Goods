@@ -1,0 +1,39 @@
+# 标的池。美股上市 ETF，按资产类别分组。
+# 风险预算：先在类别之间平分，再在类别内部平分（Carver 的 handcrafting 做法）。
+# 注意：这是今天还活着、成交量大的 ETF，是事后挑的，回测结果会因此偏好看。
+
+[baseline]
+description = "四类资产 13 只 ETF，不含加密货币"
+
+[baseline.classes.equity]
+tickers = ["SPY", "QQQ", "IWM", "EFA", "EEM"]
+
+[baseline.classes.bond]
+tickers = ["TLT", "IEF", "LQD", "TIP"]
+
+[baseline.classes.commodity]
+tickers = ["GLD", "SLV", "DBC"]
+
+[baseline.classes.real_estate]
+tickers = ["VNQ"]
+
+# 加密货币变体：比特币现货 ETF（IBIT）2024-01 才上市，之前用 Yahoo 的 BTC-USD 现货价代替。
+# 这是替代数据，不是 ETF 的真实成交价。加密货币只给 10% 的风险预算，其余四类平分剩下的 90%。
+[with_btc]
+description = "基线 13 只 + 比特币（2024-01 前用 BTC-USD 现货价代替 IBIT）"
+inherits = "baseline"
+
+[with_btc.classes.crypto]
+tickers = ["BTC-USD"]
+class_weight = 0.10
+
+# 加密货币的另一种做法：直接用美股上市的现货 ETF，模拟账户能照着记账（整数份、交易所收盘价）。
+# IBIT（比特币）2024-01 上市，ETHA（以太坊）2024-07 上市；上市满 256 个交易日才有信号，
+# 所以回测里它们 2025 年才开始占仓位，之前和基线一样。两只平分加密货币那 10% 的风险预算。
+[with_crypto]
+description = "基线 13 只 + 比特币、以太坊现货 ETF（IBIT、ETHA）"
+inherits = "baseline"
+
+[with_crypto.classes.crypto]
+tickers = ["IBIT", "ETHA"]
+class_weight = 0.10

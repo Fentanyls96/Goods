@@ -1,0 +1,122 @@
+# 实时看板（uv run quant serve）看哪些东西。改完重启服务。
+# 全部是公开行情接口，不用账号，不发送任何账户信息。
+
+# “今天”那一页下半部分“市场参考”的那排卡片，和顶上行情带里“参考”那一段，按这个顺序
+[overview]
+keys = ["^GSPC", "^IXIC", "^VIX", "^TNX", "DX-Y.NYB", "GC=F", "CL=F", "BTC-USD", "ETH-USD", "SOL-USD"]
+
+# 加密货币。id 是 Coinbase 的现货交易对；perp 是 Binance、Bybit 永续合约的代码；
+# kraken 是 Kraken 深度接口的代码；etf 是模拟账户里跟它的那只 ETF（没有就不写）。
+[crypto]
+coins = [
+  { id = "BTC-USD", name = "比特币", perp = "BTCUSDT", kraken = "XBTUSD", etf = "IBIT" },
+  { id = "ETH-USD", name = "以太坊", perp = "ETHUSDT", kraken = "ETHUSD", etf = "ETHA" },
+  { id = "SOL-USD", name = "Solana", perp = "SOLUSDT", kraken = "SOLUSD" },
+  { id = "XRP-USD", name = "瑞波币", perp = "XRPUSDT", kraken = "XRPUSD" },
+  { id = "DOGE-USD", name = "狗狗币", perp = "DOGEUSDT", kraken = "XDGUSD" },
+  { id = "ADA-USD", name = "艾达币", perp = "ADAUSDT", kraken = "ADAUSD" },
+  { id = "AVAX-USD", name = "Avalanche", perp = "AVAXUSDT", kraken = "AVAXUSD" },
+  { id = "LINK-USD", name = "Chainlink", perp = "LINKUSDT", kraken = "LINKUSD" },
+  { id = "LTC-USD", name = "莱特币", perp = "LTCUSDT", kraken = "LTCUSD" },
+  { id = "BCH-USD", name = "比特币现金", perp = "BCHUSDT", kraken = "BCHUSD" },
+]
+
+# 行情页的分组。代码是 Yahoo 的写法。kind = "yield" 表示数值本身是百分比（收益率），涨跌按基点显示。
+[[markets]]
+name = "美股指数"
+symbols = [
+  { id = "^GSPC", name = "标普 500" },
+  { id = "^IXIC", name = "纳斯达克综合" },
+  { id = "^DJI", name = "道琼斯" },
+  { id = "^RUT", name = "罗素 2000" },
+  { id = "^VIX", name = "波动率指数 VIX" },
+]
+
+[[markets]]
+name = "股指期货"
+symbols = [
+  { id = "ES=F", name = "标普 500 期货" },
+  { id = "NQ=F", name = "纳斯达克 100 期货" },
+  { id = "YM=F", name = "道琼斯期货" },
+  { id = "RTY=F", name = "罗素 2000 期货" },
+]
+
+[[markets]]
+name = "美债收益率"
+kind = "yield"
+symbols = [
+  { id = "^IRX", name = "3 个月" },
+  { id = "^FVX", name = "5 年" },
+  { id = "^TNX", name = "10 年" },
+  { id = "^TYX", name = "30 年" },
+]
+
+[[markets]]
+name = "外汇"
+symbols = [
+  { id = "DX-Y.NYB", name = "美元指数" },
+  { id = "EURUSD=X", name = "欧元/美元" },
+  { id = "JPY=X", name = "美元/日元" },
+  { id = "CNH=X", name = "美元/离岸人民币" },
+  { id = "HKD=X", name = "美元/港币" },
+  { id = "GBPUSD=X", name = "英镑/美元" },
+]
+
+[[markets]]
+name = "商品期货"
+symbols = [
+  { id = "GC=F", name = "黄金" },
+  { id = "SI=F", name = "白银" },
+  { id = "CL=F", name = "原油 WTI" },
+  { id = "BZ=F", name = "原油 布伦特" },
+  { id = "HG=F", name = "铜" },
+  { id = "NG=F", name = "天然气" },
+]
+
+[[markets]]
+name = "亚欧指数"
+symbols = [
+  { id = "^HSI", name = "恒生指数" },
+  { id = "000001.SS", name = "上证指数" },
+  { id = "^N225", name = "日经 225" },
+  { id = "^STOXX50E", name = "欧洲斯托克 50" },
+  { id = "^FTSE", name = "富时 100" },
+  { id = "^GDAXI", name = "德国 DAX" },
+]
+
+[[markets]]
+name = "美股板块 ETF"
+symbols = [
+  { id = "XLK", name = "科技" },
+  { id = "XLF", name = "金融" },
+  { id = "XLE", name = "能源" },
+  { id = "XLV", name = "医疗" },
+  { id = "XLY", name = "可选消费" },
+  { id = "XLP", name = "必需消费" },
+  { id = "XLI", name = "工业" },
+  { id = "XLU", name = "公用事业" },
+  { id = "XLB", name = "材料" },
+  { id = "XLRE", name = "地产" },
+  { id = "XLC", name = "通信" },
+]
+
+# 新闻。RSS 2.0 的地址，标题是原文。
+[[news]]
+name = "CoinDesk"
+url = "https://www.coindesk.com/arc/outboundfeeds/rss/"
+
+[[news]]
+name = "Cointelegraph"
+url = "https://cointelegraph.com/rss"
+
+[[news]]
+name = "CNBC 财经"
+url = "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+
+[[news]]
+name = "MarketWatch"
+url = "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+
+[[news]]
+name = "美联储公告"
+url = "https://www.federalreserve.gov/feeds/press_all.xml"
